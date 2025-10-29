@@ -5,21 +5,10 @@
 
 Base Learn - Translated (English)
 
- body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.6; padding:24px; max-width:980px; margin:auto; }
- h1,h2,h3 { margin-top:1.2rem; }
- pre { background:#0f172a; color:#e6eef8; padding:12px; overflow:auto; border-radius:6px; }
- code { font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
- .meta { color:#6b7280; font-size:0.95rem; }
- .note { background:#f3f4f6; padding:10px; border-radius:6px; margin:12px 0; }
- hr { margin:24px 0; }
- 
-
 
 
 # Base Learn
 
-
-Kasih — 0 mins read
 
 
 **Base Learn - Complete Guide & Solidity Tutorials**
@@ -38,19 +27,13 @@ Kasih — 0 mins read
 ## Important Links
 
 
-* [Base Learn Guild](https://guild.xyz)
 * [Remix IDE](https://remix.ethereum.org)
-* [Coinbase Wallet Extension](https://chrome.google.com/webstore)
-
 
 
 **General Instructions:**
 
  After finishing a deploy, copy the contract address. Then visit the provided address, scroll down, connect your wallet, and paste the contract address into the provided form.
  
-
-
-
 
 
 
@@ -1410,26 +1393,6 @@ Tip: Use the **Copy Code** button to easily copy each code sample.
 
 
 
-
-
----
-
-
-
-Popular Posts:
-
-
-* Base Learn
-* Tutorial: Running a Nexus CLI Node in GitHub Codespaces
-* How to Create a Web3 Wallet like MetaMask, OKX, and Bitget: Full Guide + Security Features
-* Complete Guide to Deploy Smart Contracts in Remix IDE
-* Base Learn pin 1-13 Auto Deploy
-
-
-Categories: Airdrop, Crypto, NFT, Tutorial
-
-
-© 2024 — Kasih
 
 
 
